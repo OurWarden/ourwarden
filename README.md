@@ -1,6 +1,6 @@
-<br><p align="center"> <img width="1600" height="120" alt="tumblr_680de4647d97ecb5a52b41245cf1738d_80dba8c6_2048" src="https://github.com/user-attachments/assets/451ad559-781f-4a37-b6c7-872370ef66db" />
+<br><p align="center"> <img width="540" height="77" alt="tumblr_ed6825e3e50a132755afc62d983cf368_b34ea07c_540" src="https://github.com/user-attachments/assets/3e63876c-339f-435f-8488-594a0fccf015" />
 
-<br><p align="center"> ![Visitors](https://api.visitorbadge.io/api/visitors?path=https%3A%2F%2Fgithub.com%2Fbisqueue%2Fbisqueue&label=Shards.&labelColor=%231a3070&countColor=%23f8f0dc&style=flat&labelStyle=upper)
+<br><p align="center"> ![visitors](https://visitor-badge.laobi.icu/badge?page_id=https%3A%2F%2Fgithub.com%2FPhightersWarden%2Fphighterswarden&left_text=VERDICTS.&left_color=%23ac4ec6&right_color=%233a1943&format=true&radius=7&height=23)
 
 <br><p align="center"> $\color{#4993C1}{\text{" If Only I wasn't A Doctor.. "}}$
 <br><p align="center"> $\color{#70A6CC}{\text{" I'd do A Better Job in The Action, haha..! "}}$
@@ -17,4 +17,4 @@
 
 <br><p align="center"> <img width="164" height="114" alt="tumblr_ec3bc44aa4fa34804706d32941a09b69_29d84471_100" src="https://github.com/user-attachments/assets/d1df970f-9ca6-42be-b945-73954956a537" /> <img width="164" height="114" alt="tumblr_b223b57150bf7fa8128e8008c063c2b8_cc07b0a9_250" src="https://github.com/user-attachments/assets/a47b1286-e1fa-467a-a901-a0d8f5fc6fc9" /> <img width="164" height="114" alt="tumblr_7996755ff489ccfdc208767a27ebf64f_80d6c274_250" src="https://github.com/user-attachments/assets/beb378a7-241b-4a86-ad98-268931020874" />
 
-<br><p align="center"> <img width="1600" height="120" alt="tumblr_680de4647d97ecb5a52b41245cf1738d_80dba8c6_2048" src="https://github.com/user-attachments/assets/70c664fe-dbfe-489d-bed9-c15b596bf01c" />
+<br><p align="center"> <img width="540" height="77" alt="tumblr_ed6825e3e50a132755afc62d983cf368_b34ea07c_540" src="https://github.com/user-attachments/assets/f85f8ee3-3dbb-4e19-b8a6-484eabbb6f21" />
