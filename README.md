@@ -9,7 +9,7 @@
 <br><p align="center"> <img width="20" height="20" alt="tumblr_9b5d3303eafd4d9b247950ff75750201_d33b7712_75" src="https://github.com/user-attachments/assets/c89fd0fa-f023-4567-aa69-404db00c5c89" /> *HI [KAI KAI](https://github.com/CosmoThePastryy) HIII ILYVM <33 /VPLATONIC* <img width="20" height="20" alt="tumblr_fefa8619fb46dc736cdb4a0c649e4f38_fee80423_75" src="https://github.com/user-attachments/assets/446f6047-2d7d-4327-b29c-fee120c22b8d" />
 
 <br><p align="center"> $\color{#AF73E8}{\text{" Made me kind of wonder if}}$ $\color{#1AD5B9}{\text{That Doctor}}$ $\color{#DD96F3}{\text{could give me some advice on a side hustle... "}}$
-<br><p align="center"> $\color{#DCC2F5}{\text{" Would be a good change for my boredom, haha! "}}$
+<br><p align="center"> $\color{#994BE2}{\text{" Would be a good change for my boredom, haha! "}}$
 
 [<img width="536" height="214" alt="Untitled1657_20261110081325" src="https://github.com/user-attachments/assets/788989c6-fc6a-4508-8ba2-8e705d3eeb08" />](https://bisqueue.straw.page)
 <br><p align="center"> [<img width="536" height="214" alt="Untitled1657_20261110081422" src="https://github.com/user-attachments/assets/b1ccf5a1-e15c-474c-89c7-b3e8c82dfd3f" />](https://healersparadise.atabook.org/?page=1)
