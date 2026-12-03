@@ -8,7 +8,7 @@
 <br><p align="center"> <img width="20" height="20" alt="tumblr_02edac50250721ffb99296579ce9375f_58267ec6_75" src="https://github.com/user-attachments/assets/eab06f58-cbb3-4171-8ff5-21bd0f98fdbc" /> [*THE No.1 Sister / Brother in the Whole WIDE World!!!*](https://github.com/sw33tsug4rcookie) <img width="20" height="20" alt="tumblr_b2abd35a5d62232f2c1108a28d430887_261709ad_75" src="https://github.com/user-attachments/assets/68f14288-81d2-4a5e-be2f-370dd3d403ec" />
 <br><p align="center"> <img width="20" height="20" alt="tumblr_9b5d3303eafd4d9b247950ff75750201_d33b7712_75" src="https://github.com/user-attachments/assets/c89fd0fa-f023-4567-aa69-404db00c5c89" /> *HI [KAI KAI](https://github.com/CosmoThePastryy) HIII ILYVM <33 /VPLATONIC* <img width="20" height="20" alt="tumblr_fefa8619fb46dc736cdb4a0c649e4f38_fee80423_75" src="https://github.com/user-attachments/assets/446f6047-2d7d-4327-b29c-fee120c22b8d" />
 
-<br><p align="center"> $\color{#AF73E8}{\text{" Made me kind of wonder if}}$ $\color{#1AD5B9}{\text{That Doctor}}$ $\color{#DD96F3}{\text{could give me some advice on a side hustle... "}}$
+<br><p align="center"> $\color{#AF73E8}{\text{" Made me kind of wonder if}}$ $\color{#1AD5B9}{\text{That Doctor}}$ $\color{#AF73E8}{\text{could give me some advice on a side hustle... "}}$
 <br><p align="center"> $\color{#994BE2}{\text{" Would be a good change for my boredom, haha! "}}$
 
 [<img width="536" height="214" alt="Untitled1657_20261110081325" src="https://github.com/user-attachments/assets/788989c6-fc6a-4508-8ba2-8e705d3eeb08" />](https://bisqueue.straw.page)
