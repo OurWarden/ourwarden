@@ -1,6 +1,6 @@
 <br><p align="center"> <img width="2048" height="137" alt="tumblr_e4c3a123c6a392a43d587dbbbc64ba15_5c37e9ae_2048" src="https://github.com/user-attachments/assets/39483eb7-57ac-4ac1-9029-4289a80fdf3e" />
 
-<br><p align="center"> ![visitors](https://visitor-badge.laobi.icu/badge?page_id=https%3A%2F%2Fgithub.com%2FPhightersWarden%2Fphighterswarden%2Ftree%2Fmain&left_text=VERDICTS.&left_color=%23472e66&right_color=%23160f1f&radius=0)
+<br><p align="center"> ![visitors](https://visitor-badge.laobi.icu/badge?page_id=https%3A%2F%2Fgithub.com%2FOurWarden%2Fourwarden&left_text=VERDICTS.&left_color=%234c83f0&right_color=%23ffe642&query_only=true&radius=10&height=24)
 
 <br><p align="center"> $\color{#4c83f0}{\text{" Being a Judge always gave me something to do! "}}$
 <br><p align="center"> $\color{#ffe642}{\text{" ... But never satisfaction in the end. "}}$
