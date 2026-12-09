@@ -2,7 +2,7 @@
 
 <br><p align="center"> ![visitors](https://visitor-badge.laobi.icu/badge?page_id=https%3A%2F%2Fgithub.com%2FOurWarden%2Fourwarden&left_text=GUNS%20COLLECTED&left_color=%2371cffe&right_color=%232e3438&radius=4&height=24)
 
-<br><p align="center"> $\color{#1A9CFF}{\text{Call me Ze , Judas , or Erin! I'm 19 y/o, and I'm mostly online to talk to my friends.}}$
+<br><p align="center"> $\color{#1A9CFF}{\text{Call me Ze , Judas , or Spoke! I'm 19 y/o, and I'm mostly online to talk to my friends.}}$
 <br><p align="center"> $\color{#B3DAFF}{\text{i am disrespectful if i don't know you. please int at YOUR OWN RISK.}}$
 <br><p align="center"> $\color{#1A9CFF}{\text{i'm mostly semi-verbal. i hate talking on ponytown unless friends.}}$
 
