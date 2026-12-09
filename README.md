@@ -1,4 +1,4 @@
-<br><p align="center"> <img width="2048" height="137" alt="tumblr_d89fc56039aeaa26747f4b8bf0245f48_a306619e_2048" src="https://github.com/user-attachments/assets/7ea4d6bb-c229-49f8-9ebd-ec492313846b" />
+<br><p align="center"> <img width="735" height="73" alt="tumblr_f097001f32d781e4bcee0ea25a1ecd62_a57e8079_1280" src="https://github.com/user-attachments/assets/f135fc8f-31f6-48d0-b21e-46d6b0b7b94d" />
 
 <br><p align="center"> ![visitors](https://visitor-badge.laobi.icu/badge?page_id=https%3A%2F%2Fgithub.com%2FOurWarden%2Fourwarden&left_text=VERDICTS.&left_color=%234c83f0&right_color=%23ffe642&query_only=true&radius=10&height=24)
 
@@ -14,4 +14,4 @@
 [<img width="536" height="214" alt="Untitled1657_20261110081325" src="https://github.com/user-attachments/assets/788989c6-fc6a-4508-8ba2-8e705d3eeb08" />](https://bisqueue.straw.page)
 <br><p align="center"> [<img width="536" height="214" alt="Untitled1657_20261110081422" src="https://github.com/user-attachments/assets/b1ccf5a1-e15c-474c-89c7-b3e8c82dfd3f" />](https://healersparadise.atabook.org/?page=1)
 
-<br><p align="center"> <img width="2048" height="137" alt="tumblr_e4c3a123c6a392a43d587dbbbc64ba15_5c37e9ae_2048" src="https://github.com/user-attachments/assets/ad7789cb-ca00-49f8-9187-cf455c224b41" />
+<br><p align="center"> <img width="735" height="73" alt="tumblr_ca5786d2e1d69adc25b11c7f2db3f47c_12c69242_1280" src="https://github.com/user-attachments/assets/955ccd3c-6c83-4b69-8203-4870ecbd7115" />
