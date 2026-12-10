@@ -10,5 +10,4 @@
 
 <br><p align="center"> $\color{#FFFFFF}{\text{usually found at spawn or around cafe on ss1. on ss2 it's spawn or the island.}}$
 <br><p align="center"> $\color{#6CBFFF}{\text{if i make spelling mistakes please don't point them out unless i know you. it makes me extremely upset.}}$
-<br><p align="center"> $\color{#FFFFFF}{\text{there is a good chance i'm never on for days on end due to work or for mental health reasons.}}$
-<br><p align="center"> $\color{#6CBFFF}{\text{i do use the ponytown emotes (i.e. nod, shake head) to communicate. if that bugs you too bad.}}$
+<br><p align="center"> $\color{#FFFFFF}{\text{i do use the ponytown emotes (i.e. nod, shake head) to communicate. if that bugs you too bad.}}$
