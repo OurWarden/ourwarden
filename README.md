@@ -8,4 +8,4 @@
 
 <br><p align="center"> $\color{#6CBFFF}{\text{usually found at}}$ $\color{#FFFFFF}{\text{spawn}}$ $\color{#6CBFFF}{\text{or around}}$ $\color{#FFFFFF}{\text{cafe}}$ $\color{#6CBFFF}{\text{on ss1. on ss2 it's}}$ $\color{#FFFFFF}{\text{spawn}}$ $\color{#6CBFFF}{\text{or the}}$ $\color{#FFFFFF}{\text{island.}}$
 <br><p align="center"> $\color{#FFFFFF}{\text{if i make spelling mistakes}}$ $\color{#6CBFFF}{\text{please don't point them out unless i know you.}}$ $\color{#FFFFFF}{\text{it makes me extremely upset.}}$
-<br><p align="center"> $\color{#6CBFFF}{\text{i do use the ponytown emotes}}$ $\color{#FFFFFF}{\text{(i.e. nod, shake head)}}$ $\color{#FFFFFF}{\text{to communicate. if that bugs you too bad.}}$
+<br><p align="center"> $\color{#6CBFFF}{\text{i do use the ponytown emotes}}$ $\color{#FFFFFF}{\text{(i.e. nod, shake head)}}$ $\color{#6cbFFF}{\text{to communicate. if that bugs you too bad.}}$
