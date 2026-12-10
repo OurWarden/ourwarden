@@ -1,6 +1,6 @@
 <br><p align="center"> ![visitors](https://visitor-badge.laobi.icu/badge?page_id=https%3A%2F%2Fgithub.com%2FOurWarden%2Fourwarden&left_text=GUNS%20COLLECTED&left_color=%2371cffe&right_color=%232e3438&radius=4&height=24)
 
-<br><p align="center"> $\color{#6CBFFF}{\text{Call me Ze , Judas , or Spoke!}}$
+<br><p align="center"> $\color{#6CBFFF}{\text{Call me Ze , $\color{#FFFFFF}{\text{Judas ,}}$ $\color{#6CBFFF}{\text{or Spoke!}}$
 <br><p align="center"> $\color{#FFFFFF}{\text{19 y/o , bisexual , demiromantic , agender.}}$
 <br><p align="center"> $\color{#6CBFFF}{\text{i'm disrespectful if i don't know you. interact at YOUR OWN RISK.}}$
 
