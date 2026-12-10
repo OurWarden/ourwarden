@@ -15,7 +15,4 @@
 <br><p align="center"> $\color{#FFFFFF}{\text{there is also a good chance i'm never on for days on end due to work or mental health.}}$
 <br><p align="center"> $\color{#6CBFFF}{\text{i do use the ponytown emotes (i.e. nod, shake head) to communicate. if that bugs you too bad just don't int.}}$
 
-[<img width="594" height="293" alt="Untitled1657_20261209165756" src="https://github.com/user-attachments/assets/244c73e3-5c44-4dba-a203-32b7cc2f5fba" />](https://bisqueue.straw.page)
-<br><p align="center"> [<img width="594" height="293" alt="Untitled1657_20261209165817" src="https://github.com/user-attachments/assets/e80bfdeb-b8a8-4db1-a1cc-28c41992b4dc" />](https://healersparadise.atabook.org/?page=1)
-
 <br><p align="center"> <img width="735" height="73" alt="tumblr_ca5786d2e1d69adc25b11c7f2db3f47c_12c69242_1280" src="https://github.com/user-attachments/assets/955ccd3c-6c83-4b69-8203-4870ecbd7115" />
