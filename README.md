@@ -1,5 +1,3 @@
-<br><p align="center"> <img width="735" height="73" alt="tumblr_f097001f32d781e4bcee0ea25a1ecd62_a57e8079_1280" src="https://github.com/user-attachments/assets/f135fc8f-31f6-48d0-b21e-46d6b0b7b94d" />
-
 <br><p align="center"> ![visitors](https://visitor-badge.laobi.icu/badge?page_id=https%3A%2F%2Fgithub.com%2FOurWarden%2Fourwarden&left_text=GUNS%20COLLECTED&left_color=%2371cffe&right_color=%232e3438&radius=4&height=24)
 
 <br><p align="center"> $\color{#6CBFFF}{\text{Call me Ze , Judas , or Spoke!}}$
