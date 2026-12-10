@@ -3,7 +3,6 @@
 <br><p align="center"> $\color{#6CBFFF}{\text{Call me Ze , Judas , or Spoke!}}$
 <br><p align="center"> $\color{#FFFFFF}{\text{19 y/o , bisexual , demiromantic , agender.}}$
 <br><p align="center"> $\color{#6CBFFF}{\text{i'm disrespectful if i don't know you. interact at YOUR OWN RISK.}}$
-<br><p align="center"> $\color{#FFFFFF}{\text{i'm mostly semi-verbal. i hate talking on ponytown unless friends.}}$
 
 <br><p align="center"> <img width="20" height="20" alt="tumblr_bd20c184f5b4eb48cf33e9d3e55eb288_6b777e74_75" src="https://github.com/user-attachments/assets/c136de7d-9c89-40d1-844f-b559dab89d29" /> [*THE No.1 Sister / Brother in the Whole WIDE World!!!*](https://github.com/sw33tsug4rcookie)
 <br><p align="center"> <img width="20" height="20" alt="tumblr_8624ca8c4189151fa270226da538defd_435291a2_75" src="https://github.com/user-attachments/assets/d854a169-8589-4f23-9250-86327ee1b706" /> *HI [KAI](https://github.com/CosmoThePastryy) HIII ILYVM <33 /VPLATONIC*
